@@ -5,7 +5,6 @@ This project is an example using the CrewAI framework to automate the process of
 #### Game Builder
 [![Game Builder](https://img.youtube.com/vi/g1AQxvR7Vsg/0.jpg)](https://www.youtube.com/watch?v=g1AQxvR7Vsg "Game Builder")
 
-By [@joaomdmoura](https://x.com/joaomdmoura)
 
 - [CrewAI Framework](#crewai-framework)
 - [Running the script](#running-the-script)
